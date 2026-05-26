@@ -1,0 +1,34 @@
+Tuist/.build
+*.xcodeproj
+*.xcworkspace
+Derived
+
+# macOS
+.DS_Store
+**/.DS_Store
+
+# Xcode
+xcuserdata/
+*.xccheckout
+*.moved-aside
+*.hmap
+*.ipa
+
+# SPM
+.swiftpm/
+
+# mise
+.mise.local.toml
+
+# Claude Code (machine-specific permissions)
+.claude/settings.local.json
+
+# Secrets
+.env
+*.key
+
+# Firebase — real config is not committed; see GoogleService-Info.sample.plist
+GoogleService-Info.plist
+
+# Development scratch space
+_development/
